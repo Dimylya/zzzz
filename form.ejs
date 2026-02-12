@@ -1,0 +1,10 @@
+<%- layout('layouts/main') %>
+
+<form action="/add-post" method="post">
+
+    <input name="title" type="text" placeholder="Заголовок" required>
+    <input name="img" type="text" placeholder="URL картинки" required>
+    <textarea name="content" cols="30">Текст статьи...</textarea>
+    <button>Добавить пост</button>
+
+</form>

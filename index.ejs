@@ -1,0 +1,15 @@
+<%- layout('layouts/main') %>
+
+<h2>Главная страница</h2>
+
+<hr>
+<div class="posts">
+    <%  posts.forEach(post =>{ %>
+        <div class="post">
+            <img src="<%= post.img %>" alt="post img">
+            <h3><%= post.title %></h3>
+            <p><%= post.content %></p>
+            <a href="/view/<%= post.id %>">Читать подробнее</a>
+        </div>
+    <%  }); %>
+</div>
